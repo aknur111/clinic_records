@@ -1,0 +1,12 @@
+/Users/salemkanaknur/IdeaProjects/test_task_internship/clinic-app/src/main/java/com/example/clinic/ClinicApplication.java
+/Users/salemkanaknur/IdeaProjects/test_task_internship/clinic-app/src/main/java/com/example/clinic/api/GlobalExceptionHandler.java
+/Users/salemkanaknur/IdeaProjects/test_task_internship/clinic-app/src/main/java/com/example/clinic/api/controller/PatientRecordController.java
+/Users/salemkanaknur/IdeaProjects/test_task_internship/clinic-app/src/main/java/com/example/clinic/api/dto/PatientRecordRequest.java
+/Users/salemkanaknur/IdeaProjects/test_task_internship/clinic-app/src/main/java/com/example/clinic/api/dto/PatientRecordResponse.java
+/Users/salemkanaknur/IdeaProjects/test_task_internship/clinic-app/src/main/java/com/example/clinic/domain/exception/NotFoundException.java
+/Users/salemkanaknur/IdeaProjects/test_task_internship/clinic-app/src/main/java/com/example/clinic/domain/service/PatientRecordService.java
+/Users/salemkanaknur/IdeaProjects/test_task_internship/clinic-app/src/main/java/com/example/clinic/domain/service/PatientRecordServiceImpl.java
+/Users/salemkanaknur/IdeaProjects/test_task_internship/clinic-app/src/main/java/com/example/clinic/infrastructure/persistence/entity/PatientEntity.java
+/Users/salemkanaknur/IdeaProjects/test_task_internship/clinic-app/src/main/java/com/example/clinic/infrastructure/persistence/entity/PatientRecordEntity.java
+/Users/salemkanaknur/IdeaProjects/test_task_internship/clinic-app/src/main/java/com/example/clinic/infrastructure/persistence/repository/PatientRecordRepository.java
+/Users/salemkanaknur/IdeaProjects/test_task_internship/clinic-app/src/main/java/com/example/clinic/infrastructure/persistence/repository/PatientRepository.java
